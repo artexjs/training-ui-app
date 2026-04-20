@@ -85,6 +85,24 @@
 	},
 
 	"Training": {
-		"Hello, there is nothing here yet!": "Hello, there is nothing here yet!"
+		"Hello, there is nothing here yet!": "Hello, there is nothing here yet!",
+		"Email": "Mail",
+		"Address": "Address",
+		"UserProfile": "Users Profile",
+		"Last Activity": "Last Activity",
+		"Created At": "Created At",
+		"Back to List": "Back to List",
+		"User name": "User name",
+		"User List": "User List",
+		"Total": "Total",
+		"Countries list": "Countries list",
+		"Population": "Population",
+		"Name": "Name",
+		"Sort by": "Sort by",
+		"The page you are looking for does not exist.": "The page you are looking for does not exist.",
+		"Go to Home": "Go to Home",
+		"Page Not Found": "Page Not Found",
+		"Capital": "Capital"
+
 	}
 }

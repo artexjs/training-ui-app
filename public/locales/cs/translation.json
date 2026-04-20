@@ -85,6 +85,23 @@
 	},
 
 	"Training": {
-		"Hello, there is nothing here yet!": "Zdravíčko, zatím tu nic není!"
+		"Hello, there is nothing here yet!": "Zdravíčko, zatím tu nic není!",
+		"Email": "Mail",
+		"Address": "Adresa",
+		"User Profile": "Uživatelsky profil",
+		"Last Activity": "Aktivní naposled",
+		"Created At": "Založení učtu",
+		"Back to List": "Zpět k tabulce",
+		"User name": "Přihlašovácí jmeno",
+		"User List": "Seznam uživatelů",
+		"Total": "Počet uživatelů",
+		"Countries list": "Seznam statů",
+		"Population": "Počet obyvatel",
+		"Name": "Názvu",
+		"Sort by": "Seřadit podle",
+		"The page you are looking for does not exist.": "Stránka, kterou hledáte, neexistuje.",
+		"Go to Home": "Zpět na hlávní stránku",
+		"Page Not Found": "Stránka nenalezena",
+		"Capital": "Hlávní Město"
 	}
 }
